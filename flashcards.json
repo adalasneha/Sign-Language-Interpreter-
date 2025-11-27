@@ -1,0 +1,40 @@
+{
+    "categories": ["isl", "asl", "bsl"],
+    "flashcards": {
+      "isl": [
+        { "question": "", "answer": "Excuse Me", "image": "/src/assets/address_bsl.png" },
+        { "question": "", "answer": "Hello", "image": "/src/assets/hello_isl.jpg" },
+        { "question": "", "answer": "Namaste", "image": "/src/assets/namaste_isl.jpg"},
+        { "question": "", "answer": "Hi", "image": "/src/assets/hi_isl.jpg" },
+        { "question": "", "answer": "Nice", "image": "/src/assets/nice_isl.png" },
+        { "question": "", "answer": "Please", "image": "/src/assets/please_isl.jpg" },
+        { "question": "", "answer": "Sorry", "image": "/src/assets/sorry_isl.jpg" },
+        { "question": "", "answer": "Thanks", "image": "/src/assets/thank_isl.jpg" },
+        { "question": "", "answer": "Welcome", "image": "/src/assets/welcome.jpg" }
+      ],
+      "asl": [
+        { "question": "", "answer": "College", "image": "/src/assets/college_asl.jpg" },
+        { "question": "", "answer": "Fine", "image": "/src/assets/finee_asl.jpg" },
+        { "question": "", "answer": "Afternoon", "image": "/src/assets/afternoon_asl.jpg"},
+        { "question": "", "answer": "All Day", "image": "/src/assets/all_day_asl.jpg" },
+        { "question": "", "answer": "Before", "image": "/src/assets/before_asl.jpg" },
+        { "question": "", "answer": "Die", "image": "/src/assets/die_asl.jpg" },
+        { "question": "", "answer": "Doctor", "image": "/src/assets/doctor_asl.jpg" },
+        { "question": "", "answer": "Call Me", "image": "/src/assets/call_me_asl.jpg" },
+        { "question": "", "answer": "College", "image": "/src/assets/college_asl.jpg" },
+        { "question": "", "answer": "Buy", "image": "/src/assets/buy_asl.jpg" }
+      ],
+      "bsl": [
+        { "question": "", "answer": "Address", "image": "/src/assets/address_bsl.png" },
+        { "question": "", "answer": "Art", "image": "/src/assets/art_bsl.png" },
+        { "question": "", "answer": "Bank", "image": "/src/assets/bank_bsl.png"},
+        { "question": "", "answer": "Bath", "image": "/src/assets/bath_bsl.png" },
+        { "question": "", "answer": "Cake", "image": "/src/assets/cake_bsl.png" },
+        { "question": "", "answer": "Bird", "image": "/src/assets/bird_bsl.png" },
+        { "question": "", "answer": "Congrats", "image": "/src/assets/congrats_bsl.png" },
+        { "question": "", "answer": "Bridge", "image": "/src/assets/bridge_bsl.png" },
+        { "question": "", "answer": "Bike", "image": "/src/assets/bike_bsl.png" },
+        { "question": "", "answer": "Birthday", "image": "/src/assets/birthday_bsl.png" }
+      ]
+    }
+  }
